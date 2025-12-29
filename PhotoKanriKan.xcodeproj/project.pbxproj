@@ -10,9 +10,22 @@
 		3E8E58C72F020E3D002EA398 /* PhotoKanriKan.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PhotoKanriKan.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		3E8E58E22F0213DF002EA398 /* Exceptions for "PhotoKanriKan" folder in "PhotoKanriKan" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 3E8E58C62F020E3D002EA398 /* PhotoKanriKan */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		3E8E58C92F020E3D002EA398 /* PhotoKanriKan */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				3E8E58E22F0213DF002EA398 /* Exceptions for "PhotoKanriKan" folder in "PhotoKanriKan" target */,
+			);
 			path = PhotoKanriKan;
 			sourceTree = "<group>";
 		};
@@ -256,6 +269,10 @@
 				DEVELOPMENT_TEAM = T9Z37QWK97;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PhotoKanriKan/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "写真管理官";
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "写真を選択erを表示するため";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -288,6 +305,10 @@
 				DEVELOPMENT_TEAM = T9Z37QWK97;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PhotoKanriKan/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "写真管理官";
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "写真を選択erを表示するため";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;

@@ -6,12 +6,15 @@
 //
 
 import SwiftUI
+import SwiftData
 
 @main
 struct PhotoKanriKanApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ContentView(items: [])
         }
+        .modelContainer(for: PhotoItem.self)
     }
 }
+ 
